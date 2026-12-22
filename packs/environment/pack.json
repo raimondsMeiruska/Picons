@@ -1,0 +1,9 @@
+{
+  "name": "Environment measurement",
+  "description": "CO₂, TVOC, VWC, humidity, particulate matter, air, water and related measurements.",
+  "status": "in-progress",
+  "styles": ["regular"],
+  "sizes": [20, 24, 28, 32],
+  "defaultStyle": "regular",
+  "defaultSize": 24
+}
