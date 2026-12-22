@@ -8,7 +8,7 @@ SVG is the source of truth. Icons are sharp and pixel-aligned (`1` screen px ≈
 
 | Pack | Path | Styles | Sizes | Status |
 |------|------|--------|-------|--------|
-| Environment measurement | [`packs/environment`](packs/environment) | regular | 20, 24, 28, 32 | In progress — SVG sources pending |
+| Environment | [`packs/environment`](packs/environment) | regular | 20, 24, 28, 32 | In progress — SVG sources pending |
 
 ### Structure
 
